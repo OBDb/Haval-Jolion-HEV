@@ -322,7 +322,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1702"}, "freq": 1,
   "signals": [
-    {"id": "JOLIONHEV_BATTERY_VOLTAGE", "path": "Battery", "fmt": { "len": 8, "max": 31.875, "mul": 12.5, "div": 100, "unit": "volts" }, "name": "Battery voltage"}
+    {"id": "JOLIONHEV_BATTERY_VOLTAGE", "path": "Battery", "fmt": { "len": 8, "max": 31.875, "mul": 12.5, "div": 100, "unit": "volts" }, "name": "Battery voltage", "suggestedMetric": "starterBatteryVoltage"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "210C"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
