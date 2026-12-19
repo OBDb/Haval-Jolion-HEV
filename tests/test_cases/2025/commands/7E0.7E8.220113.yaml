@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.220113
+test_cases:
+- expected_values:
+    JOLIONHEV_TURBOCHARGER_INLET_PRESSURE: 99.82812
+  response: 7E80562011331EA

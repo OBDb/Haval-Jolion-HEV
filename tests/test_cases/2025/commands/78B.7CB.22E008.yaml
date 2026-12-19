@@ -1,0 +1,5 @@
+command_id: 78B.7CB.22E008
+test_cases:
+- expected_values:
+    JOLIONHEV_BMS_CELL_VOLTAGE_MAX: 3626
+  response: 7CB0562E0080E2A

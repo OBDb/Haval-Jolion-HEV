@@ -1,0 +1,5 @@
+command_id: 78B.7CB.22E13F
+test_cases:
+- expected_values:
+    JOLIONHEV_BMS_PACK_2S_RECHARGE_POWER_LIMIT: 73
+  response: 7CB0562E13F016D

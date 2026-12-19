@@ -1,0 +1,5 @@
+command_id: 787.7C7.222108
+test_cases:
+- expected_values:
+    JOLIONHEV_MCU_TMCU_INVERTOR_T: 40
+  response: 7C70462210850

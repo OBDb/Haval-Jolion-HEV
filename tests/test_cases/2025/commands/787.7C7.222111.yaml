@@ -1,0 +1,5 @@
+command_id: 787.7C7.222111
+test_cases:
+- expected_values:
+    JOLIONHEV_MCU_TMCU_MOTOR_T_2: 37
+  response: 7C7046221114D
