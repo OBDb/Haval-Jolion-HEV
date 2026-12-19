@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.220175
+test_cases:
+- expected_values:
+    JOLIONHEV_KNOCK_SENSOR_VOLTAGE_CYL_2: 0.5005
+  response: 7E80562017519A0

@@ -1,0 +1,5 @@
+command_id: 78B.7CB.22E0C6
+test_cases:
+- expected_values:
+    JOLIONHEV_BMS_PACK_DISCHARGE_CURRENT_LIMIT: 273.8
+  response: 7CB0562E0C61CC9

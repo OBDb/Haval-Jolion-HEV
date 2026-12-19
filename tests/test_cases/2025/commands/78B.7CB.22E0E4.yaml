@@ -1,0 +1,5 @@
+command_id: 78B.7CB.22E0E4
+test_cases:
+- expected_values:
+    JOLIONHEV_BMS_PACK_LOOP_INLET_T: 31
+  response: 7CB0462E0E447

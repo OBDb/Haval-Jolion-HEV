@@ -1,0 +1,5 @@
+command_id: 763.7A3.22A019
+test_cases:
+- expected_values:
+    JOLIONHEV_HVAC_CABIN_T_FRONT: 24
+  response: 7A30562A019021C

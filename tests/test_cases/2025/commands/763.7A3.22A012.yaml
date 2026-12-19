@@ -1,0 +1,5 @@
+command_id: 763.7A3.22A012
+test_cases:
+- expected_values:
+    JOLIONHEV_HVAC_EVAPORATOR_T_FRONT: 4
+  response: 7A30562A01200F0

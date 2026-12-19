@@ -1,0 +1,5 @@
+command_id: 787.7C7.221110
+test_cases:
+- expected_values:
+    JOLIONHEV_MCU_GMCU_MOTOR_SPEED: 32767
+  response: 7C7056211107FFF

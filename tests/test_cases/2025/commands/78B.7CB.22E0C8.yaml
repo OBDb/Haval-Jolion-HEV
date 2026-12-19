@@ -1,0 +1,5 @@
+command_id: 78B.7CB.22E0C8
+test_cases:
+- expected_values:
+    JOLIONHEV_BMS_PACK_RECHARGE_CURRENT_LIMIT: -204.8
+  response: 7CB0562E0C81370

@@ -1,0 +1,5 @@
+command_id: 78B.7CB.22E15B
+test_cases:
+- expected_values:
+    JOLIONHEV_BMS_PACK_ACCUMULATED_CHARGE_1: 5959.2
+  response: 7CB0762E15B0000E8C8

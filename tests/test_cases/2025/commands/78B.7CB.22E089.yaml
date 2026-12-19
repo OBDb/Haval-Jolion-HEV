@@ -1,0 +1,5 @@
+command_id: 78B.7CB.22E089
+test_cases:
+- expected_values:
+    JOLIONHEV_BMS_MODULE_T_MINIMUM: 29
+  response: 7CB0462E08945
