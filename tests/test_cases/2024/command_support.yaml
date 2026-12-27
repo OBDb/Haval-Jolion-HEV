@@ -49,6 +49,7 @@ supported_commands_by_ecu:
   - 7DF.0111
   - 7DF.011C
   - 7DF.0131
+  - 7DF.0133
   - 7DF.0134
   - 7DF.0142
   - 7DF.0143
@@ -227,6 +228,7 @@ unsupported_commands_by_ecu:
   - 7E0.011F:RUNTM
   - 7E0.012F:FLI
   - 7E0.0131:CLR_DIST
+  - 7E0.0133:BARO
   - 7E0.0134:LAMBDA11_CURRENT,O2S11_CURRENT
   - 7E0.0142:VPWR
   - 7E0.0143:LOAD_ABS
