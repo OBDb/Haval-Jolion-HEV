@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     JOLIONHEV_TURBOCHARGER_INLET_T: 20.02343
   response: 7E80562011430DD
+- expected_values:
+    JOLIONHEV_TURBOCHARGER_INLET_T: 290.93172
+  response: 7E8056201145E04
+- expected_values:
+    JOLIONHEV_TURBOCHARGER_INLET_T: 336.11825
+  response: 7E805620114658C

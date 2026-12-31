@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     JOLIONHEV_FUEL_LEVEL_LITERS: 12
   response: '7E8056201060078'
+- expected_values:
+    JOLIONHEV_FUEL_LEVEL_LITERS: 15
+  response: '7E8056201060096'
